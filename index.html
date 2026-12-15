@@ -20,7 +20,7 @@ other languages, "the game"), made by Tayfun Games ("we", "us"), handles informa
 <h2>1. Your player number and profile</h2>
 <p>The game never asks for an e-mail address, phone number or password. When you first open it, our server gives you a
 <b>player number</b> and a secret key that is kept on your device. Friends add you by this number.</p>
-<p>Together with this number our server stores: the name you type in the game, your character's outfit, your coins and
+<p>Together with this number our server stores: the name you type in the game, the country set on your device, your character's outfit, your coins and
 in-game items, your weekly ranking points, your friend list and friend requests, the players you block, and when the
 number was created and last used. Your key is stored only as an irreversible hash.</p>
 <p>Your name, outfit, number and ranking points are visible to other players. Friends can see whether you are online or racing.</p>
@@ -53,7 +53,22 @@ or address. Our server receives the store's receipt to check that the purchase i
 and the player number so that the same receipt cannot be used twice. Coins cannot be exchanged for real money and win no real prizes.</p>
 
 <h2>5. Children</h2>
-<p>The game is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
+<p>The game is made for players of all ages, including children. From <b>version 1.0.2</b> it asks "How old are you?" before anything else starts.
+The answer stays on the device as an age group only (under 13, 13 to 15, 16 or older); our server is told only whether the account is a child account.
+Earlier versions do not have this protection and are not meant for children under 13.</p>
+<p><b>For players under 13:</b></p>
+<ul>
+<li><b>Voice chat is off and cannot be turned on.</b> The game never uses the microphone, and our server neither passes on a child's voice nor sends other players' voices to the child.</li>
+<li><b>No name of their own:</b> the child picks a made-up name such as "Mochi 42" from a ready-made list. There is no free text anywhere; players only exchange preset phrases.</li>
+<li><b>Ads:</b> only ads the child chooses to watch for free coins, only from Google AdMob, marked as child-directed, suitable for all ages and never personalised.
+The advertising ID is not used, and Unity's ad services are not started. The processing in section 3 that concerns personalised ads and Unity does not apply to children.</li>
+<li><b>Purchases:</b> before a purchase the game says that it costs real money and that a grown-up should be asked first.</li>
+<li><b>What our server keeps:</b> the player number, the made-up name, outfit, coins, purchase codes, ranking points, friend list, blocks and the dates mentioned in section 1. No country is kept.
+We use this only to run the game. The IP address is used as described in section 2.</li>
+</ul>
+<p><b>For players aged 13 to 15</b> ads are never personalised, and on iPhone the tracking question is not asked.</p>
+<p><b>Parents</b> can see what is stored, have it deleted or refuse further use: delete the account in the game (section 6) or write to us with the player number (section 8).
+If the age was entered wrongly, uninstall and reinstall the game and the question is asked again.</p>
 
 <h2 id="delete-account">6. Your choices and deleting data</h2>
 <p><b>Deleting your account:</b> in the game, Settings &gt; "Delete my account" immediately and permanently deletes your player number,
@@ -82,7 +97,7 @@ or the developer contact address on the game's store page.</p>
 <h2>1. Oyuncu numaran ve profilin</h2>
 <p>Oyunda e-posta, telefon numarası ya da şifre istenmez. Oyunu ilk açtığında sunucumuz sana bir <b>oyuncu numarası</b> ve cihazında
 saklanan gizli bir anahtar verir. Arkadaşların seni bu numarayla ekler.</p>
-<p>Sunucumuzda bu numarayla birlikte şunlar saklanır: oyunda yazdığın isim, karakterinin kıyafeti, altınların ve oyun içi eşyaların,
+<p>Sunucumuzda bu numarayla birlikte şunlar saklanır: oyunda yazdığın isim, cihazında ayarlı ülke, karakterinin kıyafeti, altınların ve oyun içi eşyaların,
 haftalık sıralama puanın, arkadaş listen ve isteklerin, engellediğin oyuncular, numaranın açıldığı ve en son kullanıldığı zaman. Anahtarın yalnızca geri
 çevrilemez biçimde (özet) saklanır.</p>
 <p>İsmin, kıyafetin, numaran ve sıralama puanın diğer oyunculara görünür. Arkadaşların çevrimiçi olup olmadığını ve yarışta olduğunu görebilir.</p>
@@ -110,7 +125,22 @@ reklam kimliği kullanılmadan önce izin sorulur; hayır dersen yine reklam gö
 gerçek olduğunu denetlemek için mağazanın fişini alır; aynı fiş iki kez kullanılmasın diye işlem kodunu, ürünü ve oyuncu numarasını saklar. Altın gerçek paraya çevrilemez, gerçek ödül kazandırmaz.</p>
 
 <h2>5. Çocuklar</h2>
-<p>Oyun 13 yaşından küçük çocuklara yönelik değildir; onlardan bilerek kişisel bilgi toplamayız.</p>
+<p>Oyun, çocuklar dahil her yaştan oyuncu içindir. <b>1.0.2 sürümünden</b> itibaren, başka hiçbir şey başlamadan önce "Kaç yaşındasın?" diye sorar.
+Cevap yalnızca yaş grubu olarak (13 yaş altı, 13-15, 16 ve üstü) cihazda kalır; sunucumuza yalnızca hesabın çocuk hesabı olup olmadığı bildirilir.
+Daha eski sürümlerde bu koruma yoktur; onlar 13 yaşından küçükler için değildir.</p>
+<p><b>13 yaşından küçük oyuncularda:</b></p>
+<ul>
+<li><b>Sesli konuşma kapalıdır ve açılamaz.</b> Oyun mikrofonu hiç kullanmaz; sunucumuz çocuğun sesini kimseye, başkalarının sesini de çocuğa iletmez.</li>
+<li><b>Kendi yazdığı isim yoktur:</b> çocuk hazır bir listeden "Mochi 42" gibi uydurma bir isim seçer. Oyunun hiçbir yerinde serbest yazışma yoktur; yalnızca hazır sözler gönderilir.</li>
+<li><b>Reklamlar:</b> yalnızca çocuğun ücretsiz altın için kendi isteğiyle açtığı reklamlar; yalnızca Google AdMob'dan, çocuğa yönelik olarak işaretli, her yaşa uygun ve asla kişiselleştirilmemiş.
+Reklam kimliği kullanılmaz, Unity'nin reklam hizmetleri hiç başlatılmaz. 3. bölümdeki kişiselleştirme ve Unity ile ilgili işlemler çocuklar için geçerli değildir.</li>
+<li><b>Satın alma:</b> oyun önce bunun gerçek para olduğunu ve bir büyüğe sorulması gerektiğini söyler.</li>
+<li><b>Sunucumuzda kalanlar:</b> oyuncu numarası, uydurma isim, kıyafet, altınlar, satın alma kodları, sıralama puanı, arkadaş listesi, engeller ve 1. bölümdeki tarihler. Ülke bilgisi tutulmaz.
+Bunları yalnızca oyunu çalıştırmak için kullanırız. IP adresi 2. bölümde anlatıldığı gibi kullanılır.</li>
+</ul>
+<p><b>13-15 yaş arasında</b> reklamlar asla kişiselleştirilmez, iPhone'da izleme sorusu sorulmaz.</p>
+<p><b>Anne babalar</b> saklanan bilgileri öğrenebilir, sildirebilir ya da kullanılmasını durdurabilir: hesabı oyundan silin (6. bölüm) ya da oyuncu numarasıyla bize yazın (8. bölüm).
+Yaş yanlış yazıldıysa oyunu silip yeniden yükleyin; soru yeniden sorulur.</p>
 
 <h2>6. Seçimlerin ve verinin silinmesi</h2>
 <p><b>Hesabını silmek:</b> Ayarlar &gt; "Hesabımı sil" düğmesi oyuncu numaranı, ismini, kıyafetini, altınlarını, puanını, arkadaşlarını ve engellerini hemen ve geri dönüşsüz siler.
